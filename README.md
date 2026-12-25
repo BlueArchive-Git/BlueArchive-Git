@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-## Tips: 本账号与 BlueArchive 商业游戏毫无任何关系，BlueArchive-Git 这个名字只是我随手起的而已，并不是一个商业账号或组织
+## Tips: 本账号与 BlueArchive 商业游戏毫无任何关系，本人只是爱好 BlueArchive 这个游戏，BlueArchive-Git 这个名字只是我随手起的而已，并不是关于 BlueArchive 的一个商业账号或组织
 
 ---
 ### 关于我
